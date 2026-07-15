@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart File Organizer & Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-dark">✨ Smart File Organizer</h1>
+            <p class="text-muted">Automatically clean up your cluttered workspace directories and run data intelligence diagnostics instantly.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-primary">
+                    <div class="card-header bg-primary text-white py-3">
+                        <h5 class="mb-0">☁️ Stage 1: Upload Workspace Files</h5>
+                    </div>
+                    <div class="card-body py-4">
+                        <p class="text-muted mb-4">Select multiple local host system files to safely cache them up inside the staging staging area.</p>
+                        
+                        <form id="uploadForm">
+                            <div class="mb-4">
+                                <label class="form-label fw-bold">Choose Local Computer Files:</label>
+                                <input type="file" id="fileInput" class="form-control" name="file">
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">⬆️ Upload Selected Batches</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-success">
+                    <div class="card-header bg-success text-white py-3">
+                        <h5 class="mb-0">⚙️ Stage 2: Execute Sorting Logic</h5>
+                    </div>
+                    <div class="card-body py-4">
+                        <p class="text-muted mb-4">Trigger the Python mapping daemon to parsing out data items instantly into structural categorical sub-trees.</p>
+                        
+                        <div class="mb-4">
+                            <span class="badge bg-dark p-2 m-1">Images</span>
+                            <span class="badge bg-dark p-2 m-1">Documents</span>
+                            <span class="badge bg-dark p-2 m-1">Videos</span>
+                            <span class="badge bg-dark p-2 m-1">Music</span>
+                            <span class="badge bg-dark p-2 m-1">Archives</span>
+                            <span class="badge bg-dark p-2 m-1">Programs</span>
+                            <span class="badge bg-dark p-2 m-1">Others</span>
+                        </div>
+                        <button id="runOptimizer" class="btn btn-success w-100 py-2 fw-bold">📁 Run Clean Up Optimizer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5 pt-3">
+            <p class="fw-bold text-secondary mb-3">Quick Operational Navigation Anchors:</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="/dashboard" class="btn btn-outline-info btn-sm px-3 rounded-pill">🌐 View Dashboard Metrics</a>
+                <a href="/reports" class="btn btn-outline-success btn-sm px-3 rounded-pill">📄 Download Reports Log</a>
+                <a href="/about" class="btn btn-outline-primary btn-sm px-3 rounded-pill">ℹ️ About Project Context</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4 bg-dark text-white mt-5">
+        <p class="mb-0 small">&copy; 2026 Smart File Organizer and Analyzer | Internship Software Project Portfolio</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

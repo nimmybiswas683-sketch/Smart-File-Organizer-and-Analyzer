@@ -1,0 +1,25 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="row mb-5 text-center bg-white p-5 rounded shadow-sm">
+    <div class="col-md-12">
+        <h2 class="fw-bold text-dark mb-3"><i class="fa-solid fa-circle-info text-primary me-2"></i>About The Technology Architecture</h2>
+        <p class="lead text-muted fs-6">A production integration project fusing Python Flask application routing structures with statistical data processing engines.</p>
+        <hr class="my-4 mx-auto" style="width: 10%; height: 2px; background-color: #0d6efd; border: none; opacity: 1;">
+    </div>
+</div>
+
+<div class="row g-4 justify-content-center">
+    <div class="col-md-8">
+        <div class="card border-0 shadow-sm p-4">
+            <h4 class="fw-bold text-dark border-bottom pb-2 mb-3"><i class="fa-solid fa-network-wired text-secondary me-2"></i>Pipeline Mechanics</h4>
+            <p class="text-secondary leading-relaxed">
+                The core backbone subsystem is built using <strong>Flask (Python)</strong> backend modules which process raw multipart form data files dynamically. Upon receipt, a parsing daemon routes incoming items into designated target system directories.
+            </p>
+            <p class="text-secondary leading-relaxed">
+                Subsequently, the system hands off execution to an internal <strong>R language runtime interface</strong> script. This engine analyzes directory volume structures, automatically evaluates frequencies, and instantly exports high-resolution graphical metrics dashboards directly onto the application web layers.
+            </p>
+        </div>
+    </div>
+</div>
+{% endblock %}
